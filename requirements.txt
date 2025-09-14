@@ -6,3 +6,6 @@ scikit-learn==1.6.1
 optuna==4.5.0
 optuna-integration==4.5.0
 pyarrow==15.0.0
+matplotlib
+seaborn
+autogluon.tabular

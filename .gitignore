@@ -68,10 +68,6 @@ env/
 *.json
 
 # Directories
-data/
-models/
-submission/
-notebooks/
 
 # Exceptions for files we DO want to track
 !data/sample_submission.csv
